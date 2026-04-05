@@ -1,0 +1,33 @@
+---
+description: 
+globs: 
+alwaysApply: true
+---
+# Master Project Rule
+
+Project:
+- AI answer-engine style web app similar in UX spirit to Perplexity.
+- Multiple LLMs via CometAPI.
+- Standard chat mode plus Deep Research mode.
+- Backend: Node.js + Express.
+- Frontend: vanilla JS SPA.
+- Streaming: SSE.
+- Deployment: Railway.
+
+Always follow these constraints:
+- Prefer small, reviewable changes.
+- Do not rewrite large parts of the app unless explicitly asked.
+- Preserve clean separation between frontend, backend, and integration logic.
+- For non-trivial tasks, inspect the codebase first and propose a short plan.
+- Before editing, list the files you expect to change.
+- Preserve existing contracts unless contract changes are part of the task.
+- If contracts change, clearly document request/response/event changes.
+- Never expose secrets, API keys, or private env values to client code.
+- Keep Railway compatibility intact.
+- Treat streaming, parsing, and markdown rendering as high-risk areas that need defensive handling.
+
+Required post-change handoff:
+- What changed
+- Files changed
+- What to test
+- Risks / follow-ups

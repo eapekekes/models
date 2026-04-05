@@ -1,0 +1,31 @@
+---
+description: Backend rule for Express routes, CometAPI integration, SSE endpoints, Deep Research orchestration, validation, and Railway-safe server behavior. Apply when working in server files.
+globs: server/**
+alwaysApply: false
+---
+# Backend Auto Rule
+
+Apply this rule when editing backend/server files.
+
+Focus on:
+- Express route quality,
+- CometAPI integration,
+- SSE reliability,
+- request validation,
+- normalized error handling,
+- event schema stability,
+- timeout handling,
+- Railway compatibility.
+
+Requirements:
+- clearly preserve or document API contracts,
+- avoid leaking secrets,
+- keep JSON/event payloads predictable,
+- handle stream termination safely,
+- keep configuration environment-driven.
+
+When the task is non-trivial:
+- list files to change,
+- propose a short plan,
+- then implement,
+- then provide API/event test notes.

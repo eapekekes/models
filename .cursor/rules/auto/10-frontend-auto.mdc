@@ -1,0 +1,31 @@
+---
+description: Frontend rule for client-side UI, state, rendering, and streaming behavior. Apply when working in client files or changing user-facing chat/research experience.
+globs: client/**
+alwaysApply: false
+---
+# Frontend Auto Rule
+
+Apply this rule when editing frontend/client files.
+
+Focus on:
+- layout, shell, sidebar, composer,
+- message rendering,
+- Deep Research UI,
+- model selector UI,
+- markdown rendering,
+- mobile responsiveness,
+- accessibility,
+- streaming UI performance.
+
+Requirements:
+- avoid unnecessary full re-renders,
+- keep UI state predictable,
+- minimize layout shift,
+- use safe markdown rendering,
+- preserve backend contract compatibility unless explicitly changed.
+
+When the task is non-trivial:
+- list files to change,
+- propose a short plan,
+- then implement,
+- then provide a test checklist.

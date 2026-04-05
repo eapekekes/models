@@ -1,0 +1,20 @@
+---
+description: Documentation rule for README, setup, API docs, architecture notes, deployment docs, and troubleshooting. Apply when editing markdown docs or project documentation.
+globs: *.md, docs/**, README*, .env.example
+alwaysApply: false
+---
+# Documentation Auto Rule
+
+Apply this rule when editing project documentation.
+
+Requirements:
+- keep docs aligned with actual code,
+- write for a developer joining later,
+- prefer practical setup and troubleshooting guidance,
+- update env var docs when config changes,
+- note API or architecture changes when relevant.
+
+Output expectations:
+- what docs changed,
+- what remains undocumented,
+- what to verify manually in setup steps.
